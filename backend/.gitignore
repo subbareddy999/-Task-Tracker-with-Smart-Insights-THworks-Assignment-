@@ -1,0 +1,12 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Database
+# Ignore the generated SQLite database file
+tasks.db
+tasks.db-journal
+
+# Environment
+.env
